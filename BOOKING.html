@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TN College Admission Portal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 59, 113, 0.7), rgba(0, 89, 168, 0.7)), url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            animation: fadeIn 1.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .watermark {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            opacity: 0.2;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: 70px auto;
+            background: rgba(0, 0, 40, 0.4);
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(8px);
+            animation: slideUp 1.3s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-size: 15px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #00aaff;
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .btn:hover {
+            background: #007acc;
+        }
+
+        .college-list {
+            width: 90%;
+            margin: 40px auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            border: 2px solid #ffffff;
+            backdrop-filter: blur(6px);
+            animation: fadeIn 2s ease;
+        }
+
+        .college-item {
+            padding: 12px;
+            margin: 10px 0;
+            background: rgba(255, 255, 255, 0.25);
+            border-radius: 10px;
+            border: 1px solid #ffffff;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 5px #88c8ff; }
+            to { box-shadow: 0 0 15px #ffffff; }
+        }
+
+        .footer {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 15px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="watermark">Created by YOU</div>
+
+<div class="container">
+    <h2>College Admission Login</h2>
+
+    <label>Candidate Name</label>
+    <input type="text" placeholder="Enter your full name">
+
+    <label>Father's Name</label>
+    <input type="text" placeholder="Enter father's name">
+
+    <label>Mother's Name</label>
+    <input type="text" placeholder="Enter mother's name">
+
+    <label>Candidate Cutoff</label>
+    <input type="number" placeholder="Enter cutoff">
+
+    <label>Caste Category</label>
+    <select>
+        <option>OC</option>
+        <option>BC</option>
+        <option>MBC</option>
+        <option>SC</option>
+        <option>ST</option>
+    </select>
+
+    <label>Select College</label>
+    <select>
+        <option>Anna University - CEG</option>
+        <option>MIT Chrompet</option>
+        <option>PSG College of Technology</option>
+        <option>SSN College of Engineering</option>
+        <option>RMK Engineering College</option>
+        <option>Sri Venkateswara College of Engineering</option>
+        <option>Thiagarajar College of Engineering</option>
+        <option>Coimbatore Institute of Technology</option>
+        <option>Kumaraguru College of Technology</option>
+    </select>
+
+    <label>Previous Year Cutoff</label>
+    <select>
+        <option>CEG CSE - 199</option>
+        <option>MIT IT - 195</option>
+        <option>PSG ECE - 193</option>
+        <option>SSN CSE - 190</option>
+        <option>RMK CSE - 182</option>
+    </select>
+
+    <button class="btn">Login / Register</button>
+</div>
+
+<div class="college-list">
+    <h3 style="text-align: center;">Top Tamil Nadu Colleges</h3>
+    <div class="college-item">Anna University - Contact: 044-2235XXXX | info@annauniv.edu</div>
+    <div class="college-item">PSG College of Technology - Contact: 0422-257XXXX | contact@psgtech.ac.in</div>
+    <div class="college-item">SSN Engineering College - Contact: 044-2747XXXX | admin@ssn.edu.in</div>
+    <div class="college-item">RMK Engineering College - Contact: 044-3330XXXX | enquiry@rmkec.ac.in</div>
+</div>
+
+<div class="footer">For help: support@tamilnaducounselling.gov.in | Helpline: 1800-425-XXXX</div>
+
+</body>
+</html>
